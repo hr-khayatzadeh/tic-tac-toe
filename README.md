@@ -1,4 +1,4 @@
-# Tic-Tac-Toe
+# tic-tac-toe
 
 A simple two-player Tic-Tac-Toe game that runs in the terminal.
 
